@@ -1,10 +1,3 @@
-# Real-time Chat Application
-
-A beautiful real-time chat application built with Next.js, Node.js, and Socket.io.
-
-## 🚀 Live Demo
-
-[View Live Application](https://your-app-name.herokuapp.com)
 
 ## Features
 
@@ -50,59 +43,6 @@ The Socket.io server runs on `http://localhost:3001`
 
 ## 🚀 Deployment
 
-### Deploy to Heroku
-
-1. **Create a Heroku account** at [heroku.com](https://heroku.com)
-
-2. **Install Heroku CLI**:
-   ```bash
-   # macOS
-   brew tap heroku/brew && brew install heroku
-   
-   # Windows
-   # Download from https://devcenter.heroku.com/articles/heroku-cli
-   ```
-
-3. **Deploy your app**:
-   ```bash
-   # Login to Heroku
-   heroku login
-   
-   # Create a new Heroku app
-   heroku create your-chat-app-name
-   
-   # Deploy
-   git add .
-   git commit -m "Initial deployment"
-   git push heroku main
-   
-   # Open your app
-   heroku open
-   ```
-
-### Deploy to Vercel (Frontend only)
-
-For frontend-only deployment, you'll need a separate backend service:
-
-1. **Deploy to Vercel**:
-   ```bash
-   npm i -g vercel
-   vercel --prod
-   ```
-
-2. **Deploy backend separately** (Railway, Render, or Heroku)
-
-### Deploy to Render
-
-1. **Connect your GitHub repository** to Render
-2. **Create a new Web Service**
-3. **Configure the service**:
-   - **Build Command**: `npm run render-build`
-   - **Start Command**: `npm run render-start`
-   - **Environment Variables**:
-     - `NODE_ENV=production`
-     - `PORT=10000`
-     - `CLIENT_URL=https://your-app-name.onrender.com`
 
 4. **Deploy**: Render will automatically deploy on every push to main branch
 
