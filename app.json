@@ -1,0 +1,29 @@
+{
+  "name": "Real-time Chat Application",
+  "description": "A beautiful real-time chat application built with Next.js, Node.js, and Socket.io",
+  "repository": "https://github.com/yourusername/realtime-chat-app",
+  "logo": "https://cdn.jsdelivr.net/npm/lucide@latest/icons/message-circle.svg",
+  "keywords": ["nextjs", "nodejs", "socketio", "chat", "realtime"],
+  "image": "heroku/nodejs",
+  "env": {
+    "NODE_ENV": {
+      "description": "Node environment",
+      "value": "production"
+    },
+    "PORT": {
+      "description": "Port for the application",
+      "value": "3000"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ]
+}
